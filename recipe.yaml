@@ -6,7 +6,6 @@ author: Custom Setup
 description: ESX RP moderne avec ox ecosystem
 
 tasks:
-
   - action: download_github
     src: https://github.com/citizenfx/cfx-server-data
     ref: master
